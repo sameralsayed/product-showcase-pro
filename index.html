@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova One X | Premium Smartphone Product Page</title>
+    <meta
+      name="description"
+      content="Nova One X is a polished responsive smartphone product page featuring gallery interactions, dynamic pricing, specs, reviews, FAQ sections, and SEO-ready HTML5 markup."
+    />
+    <meta
+      name="keywords"
+      content="smartphone product page, ecommerce product detail, responsive product page, HTML5, CSS3, SVG, Bootstrap, jQuery, JavaScript, SEO storefront"
+    />
+    <meta name="author" content="SAMER SAEID" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#101418" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Nova One X | Premium Smartphone Product Page" />
+    <meta
+      property="og:description"
+      content="An original ecommerce-style smartphone product page with gallery, variants, specs, and customer reviews."
+    />
+    <meta property="og:site_name" content="Nova One X" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nova One X | Premium Smartphone Product Page" />
+    <meta
+      name="twitter:description"
+      content="A mobile-friendly product showcase page built with HTML5, CSS3, SVG, jQuery, JavaScript, and Bootstrap."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Nova One X",
+        "description": "An original smartphone product page demo with multiple storage options, color finishes, and responsive ecommerce UI.",
+        "brand": {
+          "@type": "Brand",
+          "name": "Nova"
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "799",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <div class="container-fluid shell-container">
+          <div class="topbar-inner">
+            <a class="brand" href="#pageTop">
+              <span class="brand-badge">N</span>
+              <span>Nova Store</span>
+            </a>
+            <div class="search-box">
+              <svg class="icon"><use href="icons.svg#search"></use></svg>
+              <input type="search" placeholder="Search devices, accessories, bundles" />
+            </div>
+            <div class="top-actions">
+              <button class="icon-btn" type="button" aria-label="Wishlist">
+                <svg class="icon"><use href="icons.svg#heart"></use></svg>
+              </button>
+              <button class="icon-btn" type="button" aria-label="Cart">
+                <svg class="icon"><use href="icons.svg#cart"></use></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main id="pageTop" class="page-main">
+        <div class="container-fluid shell-container">
+          <section class="hero-strip">
+            <span class="eyebrow">New Release</span>
+            <h1>Nova One X</h1>
+            <p>Fast, cinematic, durable, and tuned for modern everyday performance.</p>
+          </section>
+
+          <section class="product-layout">
+            <div class="gallery-panel">
+              <div class="thumb-list" id="thumbList">
+                <button class="thumb-card active" type="button" data-finish="midnight">
+                  <span class="thumb-label">Midnight</span>
+                </button>
+                <button class="thumb-card" type="button" data-finish="silver">
+                  <span class="thumb-label">Silver</span>
+                </button>
+                <button class="thumb-card" type="button" data-finish="blue">
+                  <span class="thumb-label">Ocean Blue</span>
+                </button>
+                <button class="thumb-card" type="button" data-finish="rose">
+                  <span class="thumb-label">Rose Gold</span>
+                </button>
+              </div>
+
+              <div class="device-stage">
+                <div id="deviceFrame" class="device-frame finish-midnight">
+                  <div class="device-shadow"></div>
+                  <div class="device-body">
+                    <div class="camera-cluster">
+                      <span></span>
+                      <span></span>
+                      <span></span>
+                    </div>
+                    <div class="screen-reflection"></div>
+                    <div class="screen-card">
+                      <span>NovaOS 6</span>
+                      <strong>48MP Vision Camera</strong>
+                      <em>6.3" OLED Display</em>
+                    </div>
+                  </div>
+                </div>
+                <div class="gallery-badge">360° style preview</div>
+              </div>
+            </div>
+
+            <div class="purchase-panel">
+              <div class="panel-card">
+                <span class="eyebrow">Smartphone</span>
+                <h2>Nova One X, 128GB, Midnight Black</h2>
+                <div class="rating-row">
+                  <div class="stars">★★★★☆</div>
+                  <span>4.5 out of 5</span>
+                  <a href="#reviews">3,284 ratings</a>
+                </div>
+
+                <div class="price-block">
+                  <span class="price-label">Deal Price</span>
+                  <strong id="priceValue">$799</strong>
+                  <p id="priceNote">Includes standard charger and one-year limited warranty.</p>
+                </div>
+
+                <div class="choice-block">
+                  <h3>Choose finish</h3>
+                  <div id="finishOptions" class="option-row">
+                    <button class="option-pill active" type="button" data-finish="midnight">Midnight</button>
+                    <button class="option-pill" type="button" data-finish="silver">Silver</button>
+                    <button class="option-pill" type="button" data-finish="blue">Ocean Blue</button>
+                    <button class="option-pill" type="button" data-finish="rose">Rose Gold</button>
+                  </div>
+                </div>
+
+                <div class="choice-block">
+                  <h3>Choose storage</h3>
+                  <div id="storageOptions" class="option-row">
+                    <button class="option-pill active" type="button" data-storage="128">128GB</button>
+                    <button class="option-pill" type="button" data-storage="256">256GB</button>
+                    <button class="option-pill" type="button" data-storage="512">512GB</button>
+                  </div>
+                </div>
+
+                <div class="availability-card">
+                  <div>
+                    <strong>In stock</strong>
+                    <span>Free delivery available in eligible areas.</span>
+                  </div>
+                  <div class="quantity-box">
+                    <label class="visually-hidden" for="quantitySelect">Quantity</label>
+                    <select id="quantitySelect" class="form-select">
+                      <option>Qty: 1</option>
+                      <option>Qty: 2</option>
+                      <option>Qty: 3</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="action-column">
+                  <button id="cartBtn" class="btn btn-buy primary-buy" type="button">Add to Cart</button>
+                  <button id="buyBtn" class="btn btn-buy secondary-buy" type="button">Buy Now</button>
+                </div>
+
+                <div id="actionMessage" class="action-message" aria-live="polite">
+                  Select finish and storage to see pricing updates.
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="content-grid">
+            <div class="detail-column">
+              <section class="panel-card feature-card">
+                <div class="section-head">
+                  <span class="eyebrow">Highlights</span>
+                  <h2>What stands out</h2>
+                </div>
+                <ul class="feature-list">
+                  <li>6.3-inch OLED display with high brightness and smooth motion.</li>
+                  <li>48MP main camera system with low-light enhancement.</li>
+                  <li>All-day battery life with fast wired charging.</li>
+                  <li>Durable aluminum frame with matte glass finish.</li>
+                  <li>5G-ready connectivity and advanced on-device performance.</li>
+                </ul>
+              </section>
+
+              <section class="panel-card specs-card">
+                <div class="section-head">
+                  <span class="eyebrow">Technical details</span>
+                  <h2>Product specifications</h2>
+                </div>
+                <div class="spec-grid">
+                  <div><strong>Display</strong><span>6.3-inch OLED</span></div>
+                  <div><strong>Chip</strong><span>Nova A17</span></div>
+                  <div><strong>Camera</strong><span>48MP + 12MP dual system</span></div>
+                  <div><strong>Battery</strong><span>Up to 24 hours video playback</span></div>
+                  <div><strong>Connectivity</strong><span>5G, Wi-Fi 6E, Bluetooth 5.3</span></div>
+                  <div><strong>Security</strong><span>Face unlock + secure enclave</span></div>
+                </div>
+              </section>
+
+              <section class="panel-card faq-card">
+                <div class="section-head">
+                  <span class="eyebrow">FAQ</span>
+                  <h2>Common product questions</h2>
+                </div>
+                <div class="accordion" id="faqAccordion">
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne">
+                        Is the charger included?
+                      </button>
+                    </h3>
+                    <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body">
+                        Yes. This demo package includes a standard charger and cable in the box.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo">
+                        Does the storage affect the price?
+                      </button>
+                    </h3>
+                    <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body">
+                        Yes. The selected storage option updates the displayed price instantly.
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h3 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqThree">
+                        Is the page mobile-friendly?
+                      </button>
+                    </h3>
+                    <div id="faqThree" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                      <div class="accordion-body">
+                        Yes. The layout is optimized for phones, tablets, laptops, and large desktop displays.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <aside id="reviews" class="review-column">
+              <section class="panel-card review-card">
+                <div class="section-head">
+                  <span class="eyebrow">Reviews</span>
+                  <h2>Customer feedback</h2>
+                </div>
+                <div class="rating-summary">
+                  <strong>4.5</strong>
+                  <span>Average rating</span>
+                </div>
+                <div class="review-list">
+                  <article class="review-item">
+                    <h3>Great balance of speed and battery</h3>
+                    <p>The finish feels premium and the battery life has been excellent through daily use.</p>
+                    <span>Verified buyer · 5 stars</span>
+                  </article>
+                  <article class="review-item">
+                    <h3>Camera is very reliable</h3>
+                    <p>Photos are sharp, especially in evening scenes. The interface also feels very smooth.</p>
+                    <span>Verified buyer · 4 stars</span>
+                  </article>
+                  <article class="review-item">
+                    <h3>Clean design and strong screen</h3>
+                    <p>The display is bright outdoors and the phone feels compact without being cramped.</p>
+                    <span>Verified buyer · 5 stars</span>
+                  </article>
+                </div>
+              </section>
+            </aside>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container-fluid shell-container">
+          <div class="footer-inner">
+            <p>
+              <strong>SAMER SAEID</strong> Made by ♥️
+              <a href="https://bio.link/samer" target="_blank" rel="noopener noreferrer">
+                https://bio.link/samer
+              </a>
+            </p>
+            <p>Copyright SAMER SAEID</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script
+      src="https://code.jquery.com/jquery-3.7.1.min.js"
+      integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+      crossorigin="anonymous"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
